@@ -1,2 +1,2 @@
-# Wareframe_Proyecto_Formativo
+# Wireframe_Proyecto_Formativo
 Wireframe Proyecto Formativo
